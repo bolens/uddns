@@ -34,7 +34,7 @@
     "prepare": "vp config"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@opentelemetry/api": "^1.10.0",
     "express": "^5.3.0",
     "yaml": "^2.9.1",
